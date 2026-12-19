@@ -280,11 +280,33 @@
 
     <!-- 導覽列 -->
     <nav class="fixed w-full z-50 px-6 py-2 flex justify-between items-center bg-glass border-b accent-border/30">
-        <div class="logo-box" onclick="window.scrollTo(0,0)">
-            <!-- 確保 src 指向正確的 SVG 檔案路徑 -->
-            <img src="umoo125.svg" alt="[有木125 標誌]" class="logo-img"
-                onerror="this.src='https://placehold.co/200x200/1A3024/B1A21E?text=125'">
-            <div class="serif text-2xl font-bold tracking-tighter text-[#1A3024]">有木125</div>
+        <div class="flex items-center gap-4">
+            <div class="logo-box" onclick="window.scrollTo(0,0)">
+                <!-- 確保 src 指向正確的 SVG 檔案路徑 -->
+                <img src="umoo125.svg" alt="[有木125 標誌]" class="logo-img"
+                    onerror="this.src='https://placehold.co/200x200/1A3024/B1A21E?text=125'">
+                <div class="serif text-2xl font-bold tracking-tighter text-[#1A3024]">有木125</div>
+            </div>
+            <!-- 社群連結 -->
+            <div class="flex items-center gap-1 text-[#1A3024]">
+                <a href="https://www.facebook.com/share/1FMGVJpviE/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Facebook" title="Facebook" class="p-2 hover:text-[#801A24] transition-colors">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                    </svg>
+                </a>
+                <a href="https://www.instagram.com/umoo125farm?hvrq=cDh2MDJkNjFuNGZx" target="_blank"
+                    rel="noopener noreferrer" aria-label="Instagram" title="Instagram"
+                    class="p-2 hover:text-[#801A24] transition-colors">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                        <path d="M17.5 6.5h.01" />
+                    </svg>
+                </a>
+            </div>
         </div>
 
         <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
@@ -725,11 +747,23 @@
             <div class="serif text-3xl text-white mb-4">有木 125</div>
             <p class="text-sm opacity-60">237 新北市三峽區有木里 125 號</p>
             <div class="flex justify-center gap-6 mt-8">
-                <!-- 更新後的 FB 連結 -->
-                <a href="https://www.facebook.com/profile.php?id=100094559655023" target="_blank"
-                    class="hover:text-white transition-colors"><i data-lucide="facebook"></i></a>
-                <a href="https://www.instagram.com/umoo125?igsh=NWw5YzJoZmVreHB2"
-                    class="hover:text-white transition-colors"><i data-lucide="instagram"></i></a>
+                <!-- 社群連結 -->
+                <a href="https://www.facebook.com/share/1FMGVJpviE/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Facebook" title="Facebook" class="hover:text-white transition-colors">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                    </svg>
+                </a>
+                <a href="https://www.instagram.com/umoo125farm?hvrq=cDh2MDJkNjFuNGZx" target="_blank" rel="noopener noreferrer"
+                    aria-label="Instagram" title="Instagram" class="hover:text-white transition-colors">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                        <path d="M17.5 6.5h.01" />
+                    </svg>
+                </a>
                 <a href="mailto:ih2562@msn.com" class="hover:text-white transition-colors"><i
                         data-lucide="mail"></i></a>
             </div>
