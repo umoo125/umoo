@@ -261,9 +261,9 @@
 <!-- ========== HOME ========== -->
 <div id="view-home" class="view active">
   <section class="hero">
-    <div class="hero-badge">🎉 台灣最大活動資訊平台</div>
-    <h1>找到你最感興趣的活動</h1>
-    <p>精選全台展覽、講座、工作坊與節慶活動，每天更新</p>
+    <div class="hero-badge">🌿 新北三峽・有木里</div>
+    <h1>來有木125，參加一場山林裡的活動</h1>
+    <p>親子活動、手作體驗與戶外聚會，讓自然成為生活的一部分</p>
     <div class="search-wrap">
       <input type="text" id="search-input" placeholder="搜尋活動名稱、地點、主題…" oninput="renderHome()" onkeydown="if(event.key==='Enter')doSearch()">
       <button class="btn-primary" onclick="doSearch()">搜尋</button>
@@ -299,10 +299,10 @@
 
         <div class="submit-banner">
           <div>
-            <h3>想讓更多人看見你的活動？</h3>
-            <p>免費刊登，送出後立即寫入資料庫上架</p>
+            <h3>想在有木125舉辦活動？</h3>
+            <p>先填寫活動構想，再與農場聯絡確認檔期與細節</p>
           </div>
-          <button class="btn-white" onclick="showView('form')">立即刊登 →</button>
+          <button class="btn-white" onclick="showView('form')">填寫活動資訊 →</button>
         </div>
       </div>
 
@@ -344,7 +344,7 @@
       <a href="#">關於我們</a><a href="#">刊登活動</a><a href="#">廣告合作</a>
       <a href="#">使用條款</a><a href="#">隱私政策</a><a href="#">聯絡我們</a>
     </div>
-    <div>活動廣場 © 2025 · 讓每一個活動被看見</div>
+    <div>有木125 活動廣場 © 2026 · 讓自然成為生活的一部分</div>
   </footer>
 </div>
 
@@ -1230,7 +1230,7 @@ function shareEvent() {
   var base = '【' + currentEvent.name + '】' + (currentEvent.tagline ? ' ' + currentEvent.tagline : '') +
              '\n📅 ' + (currentEvent.dateStart||'').replace(/-/g,'/') +
              (currentEvent.city ? '\n📍 ' + currentEvent.city : '') +
-             '\n\n— 活動廣場';
+             '\n\n— 有木125 活動廣場';
   var full = base + '\n' + siteUrl;
   if (navigator.clipboard) {
     navigator.clipboard.writeText(full).then(function(){ toast('✅ 已複製，請直接貼上分享'); });
