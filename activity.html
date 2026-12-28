@@ -1327,10 +1327,17 @@ function doSearch() {
   if (target) target.scrollIntoView({behavior:'smooth', block:'start'});
 }
 
+// 以台灣時間（UTC+8）判斷日期；活動結束日的隔天起不再顯示，資料仍保留
+function todayTW() { return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10); }
+function isUpcoming(e) {
+  var end = e.dateEnd || e.dateStart || '';
+  return !end || end >= todayTW();
+}
+
 function renderHome() {
   try {
-  var all = dbGetAll();
-  var list = getFiltered();
+  var all = dbGetAll().filter(isUpcoming);
+  var list = getFiltered().filter(isUpcoming);
   updateAdminBar();
 
   // Stats
@@ -1348,6 +1355,7 @@ function renderHome() {
   var featuredEl = document.getElementById('featured-section');
   var featured = list.filter(function(e){ return e.plan==='featured'||e.plan==='premium'; }).slice(0,3);
   if (!featured.length) featured = list.slice(0,3);
+  featuredEl.previousElementSibling.style.display = featured.length ? '' : 'none';
   if (!featured.length) {
     featuredEl.style.display = 'none';
   } else {
@@ -1372,7 +1380,7 @@ function renderHome() {
 
   // Deadline sidebar
   var deadlineEl = document.getElementById('deadline-list');
-  var dl = all.filter(function(e){ return e.deadline; })
+  var dl = all.filter(function(e){ return e.deadline && e.deadline >= todayTW(); })
               .sort(function(a,b){ return a.deadline.localeCompare(b.deadline); })
               .slice(0,4);
   if (!dl.length) {
